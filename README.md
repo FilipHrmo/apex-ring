@@ -12,7 +12,7 @@ Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel,
 2. The first time, Windows may show a warning, because the launcher is not signed. Click **More info**, then **Run anyway**.
 3. The launcher downloads the game and keeps it up to date. Press **Play**.
 
-The arrows under the Play button switch to an older version.
+The arrows browse older versions. Nothing happens until you press Download, and Delete removes a version you no longer want.
 
 ## Controller
 
@@ -20,7 +20,7 @@ The arrows under the Play button switch to an older version.
 | --- | --- |
 | Right trigger / left trigger | accelerate / brake and reverse |
 | Left stick | steer |
-| A | handbrake |
+| A or RB | handbrake |
 | Y | change camera |
 | B | nitro (upgrade races, police chases) |
 | Right stick (press) | look back |
