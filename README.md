@@ -4,6 +4,8 @@ A low-poly racing game for one to four players on one screen, made for Windows a
 
 15 cars in three classes (street, GT, rally), six tracks (forest circuit, seaside circuit, snow, mountain pass, dirt rally, city), changing weather, and assists that every player sets for themselves.
 
+Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally. Traffic, contact and computer drivers can be switched on or off.
+
 ## Play
 
 1. Download **[ApexRingLauncher.exe](https://github.com/FilipHrmo/apex-ring/releases/latest/download/ApexRingLauncher.exe)** and open it.
