@@ -2,9 +2,9 @@
 
 A low-poly racing game for one to four players on one screen, made for Windows and game controllers.
 
-18 cars in three classes (street, GT, rally), eleven tracks (forest, autumn, seaside, desert and snow circuits, a mountain pass, rallies on dirt, gravel and snow, two city tracks), each of them also in reverse, changing weather, and assists that every player sets for themselves.
+18 cars in three classes (street, GT, rally), twelve tracks (forest, autumn, seaside, desert and snow circuits, a banked stadium oval, a mountain pass, rallies on dirt, gravel and snow, two city tracks), each of them also in reverse, changing weather, and assists that every player sets for themselves.
 
-Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally, elimination, drift battle, time trial with a ghost car and medals, team race, free drive, and five cups, from four easy races to a nine-race championship. Replay with TV cameras, a photo mode, 33 trophies. Traffic, contact and computer drivers can be switched on or off.
+Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally, elimination, drift battle, time trial with a ghost car and medals, team race, free drive, and five cups, from five easy races to a nine-race championship. Replay with TV cameras, a photo mode, 33 trophies. Traffic, contact and computer drivers can be switched on or off.
 
 ## Play
 
