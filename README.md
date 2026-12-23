@@ -2,7 +2,7 @@
 
 A low-poly racing game for one to four players on one screen, made for Windows and game controllers.
 
-18 cars in three classes (street, GT, rally), thirteen tracks (forest, autumn, seaside, desert and snow circuits, a banked stadium oval, a mountain pass, a red canyon climb, rallies on dirt, gravel and snow, two city tracks), each of them also in reverse, changing weather, paints, designs, rims and underglow to choose, and assists that every player sets for themselves.
+13 cars in three classes (street, GT, rally), thirteen tracks (forest, autumn, seaside, desert and snow circuits, a banked stadium oval, a mountain pass, a red canyon climb, rallies on dirt, gravel and snow, two city tracks), each of them also in reverse, changing weather, paints, designs, rims and underglow to choose, and assists that every player sets for themselves.
 
 Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally, elimination, drift battle, time trial with a ghost car and medals, team race, golden car (touch it to take the gold), free drive, and seven cups, from five easy races to a nine-race championship. Replay with TV cameras, a photo mode, 33 trophies. Traffic, contact and computer drivers can be switched on or off.
 
@@ -12,7 +12,7 @@ Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel,
 2. The first time, Windows may show a warning, because the launcher is not signed. Click **More info**, then **Run anyway**.
 3. The launcher downloads the game and keeps it up to date. Press **Play**.
 
-The arrows browse older versions. Nothing happens until you press Download, and Delete removes a version you no longer want.
+The arrows browse older versions. The launcher keeps itself up to date and always opens on the newest version of the game, but nothing downloads until you press Update, and Delete removes a version you no longer want.
 
 ## Controller
 
@@ -23,7 +23,7 @@ The arrows browse older versions. Nothing happens until you press Download, and 
 | A or RB | handbrake |
 | Y | change camera |
 | B | nitro (upgrade races, police chases) |
-| Right stick (press) | look back |
+| Right stick | look around, in the menu around your car (press: look back) |
 | Left stick (press) | horn, traffic ahead makes room |
 | RB / LB | shift up / down (manual gearbox) |
 | X (hold) | back to the track |
@@ -33,4 +33,4 @@ The arrows browse older versions. Nothing happens until you press Download, and 
 
 Made with [Godot Engine](https://godotengine.org/license) (MIT). Font: Titillium Web (SIL Open Font License 1.1).
 
-Car models under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), changed for this game: ["Nissan GTR"](https://poly.pizza/m/a_HKCtYAv2W) by David Sirera, ["2015 Dodge Challenger"](https://poly.pizza/m/1jB8I4t5w4) by Grzybek, ["CAR Model"](https://poly.pizza/m/5zUWP5UsLg-) by Ignition Labs, ["1994 Nissan 180MX"](https://poly.pizza/m/c7vlPQ8dlt) by Grzybek, ["Mazda RX-7"](https://poly.pizza/m/SnIoWlh7S2) by IvOfficial, ["Toyota AE86"](https://poly.pizza/m/ZEFWmOPSgh) by IvOfficial, ["Ferrari F40"](https://poly.pizza/m/RTwim9bhNd) by PuKkBuMXDD, ["Sports Hatchback"](https://poly.pizza/m/DobtD8JyoW) by ReppenThe303, ["Endurance Race Car"](https://poly.pizza/m/O2ctIKoLrr) by Streetsrak3r, ["Low Poly Mini Cooper"](https://poly.pizza/m/2whNujq5rNd) by Gilang Romadhan, ["Chevrolet Camaro"](https://poly.pizza/m/kVcKsd2dEk) by PuKkBuMXDD, ["Camaro ZL1 2017"](https://poly.pizza/m/7bF7UVAoYRG) by Kris Tong, ["Mitsubishi L200"](https://poly.pizza/m/4qjS9tFhsJg) by Muhammad Reyhan, ["Generic Van"](https://poly.pizza/m/BbRojf2v3H) by PuKkBuMXDD, ["Taxi"](https://poly.pizza/m/fet47VieV0L) by Poly by Google, ["Bus"](https://poly.pizza/m/4CPpvEmrMoF) by Poly by Google, ["Toyota Hilux 97"](https://poly.pizza/m/8-0nFArehjd) by Muhammad Reyhan. Traffic cars by Quaternius (CC0). Not connected to any car maker.
+Car models, changed for this game: under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ["Nissan Skyline R34 GT-R"](https://sketchfab.com/3d-models/ff8fb2251dfa4bb9979e7022c5a6666c) by Lexyc16, ["Nissan Z Proto"](https://sketchfab.com/3d-models/db9a5f7ae9d84a0fb01cac96afe3e69c) by Lexyc16, ["Mazda RX-7 FD"](https://sketchfab.com/3d-models/d35ff630df614771b82e7b2f59035b1e) by Lexyc16, ["Toyota Corolla AE86 Trueno"](https://sketchfab.com/3d-models/fe02fba6302e450ea8424591493341ea) by Lexyc16, ["Mercedes-Benz AMG GT-R"](https://sketchfab.com/3d-models/2c21b97ff3dc4fc3b1ef9e4bb0164318) by SimonStrikesBack, ["Porsche 911 GT3 R 2019"](https://sketchfab.com/3d-models/bd46472ba1244653810e4e03f219af1a) by mrDiG, ["Ford Focus Concept"](https://sketchfab.com/3d-models/70fbe62656ec4bd0b136c4a52ee39904) by Ezequiel.Bohemio; under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) ["2015 Dodge Challenger"](https://poly.pizza/m/1jB8I4t5w4) by Grzybek, ["CAR Model"](https://poly.pizza/m/5zUWP5UsLg-) by Ignition Labs, ["Endurance Race Car"](https://poly.pizza/m/O2ctIKoLrr) by Streetsrak3r, ["Low Poly Mini Cooper"](https://poly.pizza/m/2whNujq5rNd) by Gilang Romadhan, ["Mitsubishi L200"](https://poly.pizza/m/4qjS9tFhsJg) by Muhammad Reyhan, ["Generic Van"](https://poly.pizza/m/BbRojf2v3H) by PuKkBuMXDD, ["Taxi"](https://poly.pizza/m/fet47VieV0L) by Poly by Google, ["Bus"](https://poly.pizza/m/4CPpvEmrMoF) by Poly by Google, ["Toyota Hilux 97"](https://poly.pizza/m/8-0nFArehjd) by Muhammad Reyhan. Traffic cars by Quaternius (CC0). Not connected to any car maker.
