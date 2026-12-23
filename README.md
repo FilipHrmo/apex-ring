@@ -4,7 +4,7 @@ A low-poly racing game for one to four players on one screen, made for Windows a
 
 15 cars in three classes (street, GT, rally), nine tracks (forest, seaside, desert and snow circuits, a mountain pass, dirt and snow rallies, two city tracks), changing weather, and assists that every player sets for themselves.
 
-Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally, elimination, drift battle, time trial with a ghost car and medals, and a eight-race championship. Replay with TV cameras and a photo mode. Traffic, contact and computer drivers can be switched on or off.
+Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel, rally, elimination, drift battle, time trial with a ghost car and medals, and a eight-race championship. Replay with TV cameras, a photo mode, 28 trophies. Traffic, contact and computer drivers can be switched on or off.
 
 ## Play
 
@@ -24,6 +24,7 @@ The arrows under the Play button switch to an older version.
 | Y | change camera |
 | B | nitro (upgrade races, police chases) |
 | Right stick (press) | look back |
+| Left stick (press) | horn, traffic ahead makes room |
 | RB / LB | shift up / down (manual gearbox) |
 | X (hold) | back to the track |
 | Menu | pause |
