@@ -14,6 +14,8 @@ Modes: circuit race, upgrade race with pit stops, cops and runners, uphill duel,
 2. The first time, Windows may show a warning, because the launcher is not signed. Click **More info**, then **Run anyway**.
 3. The launcher downloads the game and keeps it up to date. Press **Play**.
 
+The launcher has profiles: **Latest** always updates in place and downloads only what changed. With **New profile** you can keep any version you like next to it.
+
 **Mac** (new, still being tested)
 
 1. Download **[ApexRingLauncher-mac.zip](https://github.com/FilipHrmo/apex-ring/releases/latest/download/ApexRingLauncher-mac.zip)**, open it and move **Apex Ring Launcher** to **Applications**.
